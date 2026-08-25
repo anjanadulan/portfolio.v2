@@ -15,6 +15,7 @@
 - **Frontend**: TypeScript, React, Astro, Tailwind CSS, Lit, Three.js, HTML5, CSS3
 - **Backend & Data**: Java, Spring Boot, Node.js, Express, REST APIs, WebSockets, MySQL, PostgreSQL, Prisma, JDBC
 - **Systems & Hardware**: ESP32, ESP32-CAM, NodeMCU, Arduino, TDS sensors, local Wi-Fi control loops, camera streaming
+- **Creative & Media**: Graphic Design, Video Editing, Photography, Videography, UI/UX Design, Visual Storytelling
 
 ## Featured Projects
 
