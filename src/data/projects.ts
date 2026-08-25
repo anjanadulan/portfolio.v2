@@ -86,17 +86,20 @@ export const projects: Project[] = [
 export const experiments = [
   {
     title: "Voltwise",
-    summary: "A modern web application for electrical and energy management insights.",
+    summary: "Energy management web app built for the General Sir John Kotelawala Defence University (KDU) Competition — selected as Finalist with official certification.",
     stack: "React / TypeScript / Tailwind CSS",
     href: "https://voltwise-aw.vercel.app",
-    demo: "https://voltwise-aw.vercel.app"
+    demo: "https://voltwise-aw.vercel.app",
+    linkedinPost: "https://www.linkedin.com/feed/update/urn:li:activity:7496844433993347072/",
+    context: "KDU Finalist 🏆"
   },
   {
     title: "Mr. Artist",
-    summary: "A creative art portfolio showcase platform featuring custom visual layouts and digital artwork galleries.",
+    summary: "Production digital artwork showcase and e-commerce web platform custom built for a client business.",
     stack: "React / Creative Media / Tailwind CSS",
     href: "https://mr-artist.vercel.app",
-    demo: "https://mr-artist.vercel.app"
+    demo: "https://mr-artist.vercel.app",
+    context: "Client Project 💼"
   },
   {
     title: "Water Quality Checker",

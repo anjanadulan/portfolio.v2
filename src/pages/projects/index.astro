@@ -65,8 +65,17 @@ import { projects, experiments } from "../../data/projects";
         {experiments.map((experiment, index) => (
           <article class="experiment-row" data-reveal>
             <span>0{index + 1}</span>
-            <div class="experiment-row-main"><div><h3>{experiment.title}</h3><p>{experiment.summary}</p></div></div>
-            <a href={experiment.href} target="_blank" rel="noreferrer">View source ↗</a>
+            <div class="experiment-row-main">
+              <div>
+                <h3>{experiment.title} {experiment.context && <small class="experiment-badge">{experiment.context}</small>}</h3>
+                <p>{experiment.summary}</p>
+              </div>
+            </div>
+            <div class="experiment-links">
+              {experiment.demo && <a href={experiment.demo} target="_blank" rel="noreferrer">Live site ↗</a>}
+              {experiment.linkedinPost && <a href={experiment.linkedinPost} target="_blank" rel="noreferrer">LinkedIn ↗</a>}
+              {!experiment.demo && experiment.href && <a href={experiment.href} target="_blank" rel="noreferrer">View source ↗</a>}
+            </div>
           </article>
         ))}
       </div>
