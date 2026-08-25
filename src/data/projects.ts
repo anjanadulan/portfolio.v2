@@ -85,6 +85,20 @@ export const projects: Project[] = [
 
 export const experiments = [
   {
+    title: "Voltwise",
+    summary: "A modern web application for electrical and energy management insights.",
+    stack: "React / TypeScript / Tailwind CSS",
+    href: "https://voltwise-aw.vercel.app",
+    demo: "https://voltwise-aw.vercel.app"
+  },
+  {
+    title: "Mr. Artist",
+    summary: "A creative art portfolio showcase platform featuring custom visual layouts and digital artwork galleries.",
+    stack: "React / Creative Media / Tailwind CSS",
+    href: "https://mr-artist.vercel.app",
+    demo: "https://mr-artist.vercel.app"
+  },
+  {
     title: "Water Quality Checker",
     summary: "An ESP32 TDS sensor that categorizes water quality and streams live readings to a Firebase web dashboard.",
     stack: "ESP32 / TDS sensor / Firebase",

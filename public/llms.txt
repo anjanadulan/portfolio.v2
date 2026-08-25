@@ -49,6 +49,8 @@
 - **Case Study**: https://anjanaww.vercel.app/projects/agrochain/
 
 ## Smaller Builds & Experiments
+- **Voltwise**: Web application for energy and electrical management insights. (https://voltwise-aw.vercel.app)
+- **Mr. Artist**: Creative art portfolio showcase platform with custom digital artwork galleries. (https://mr-artist.vercel.app)
 - **Water Quality Checker**: ESP32 TDS sensor with Firebase real-time web dashboard. (https://github.com/anjanadulan/Water-Quality-Checker)
 - **Orbital**: Satellite IP/GPS map tracking using MapLibre GL and OpenFreeMap. (https://github.com/anjanadulan/iphunt-satellite-map)
 - **SimpleCalc**: Java Servlet calculator running on Tomcat with responsive dark UI. (https://github.com/anjanadulan/simpleCalc-jsp-servlets-)
